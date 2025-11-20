@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+body{
+    @apply bg-[#ededeb]
+}
+
+@layer components{
+
+    .background-image{
+        @apply bg-[url("https://cdn11.bigcommerce.com/s-s9zgqi/images/stencil/1280x1280/uploaded_images/best-new-york-fashion-week-street-style-spring-2019.jpg")]
+        bg-center bg-no-repeat relative
+    }
+    .layer-cover{
+        @apply bg-black absolute inset-0 opacity-50 w-[83.5%] mx-auto
+    }
+    .para1{
+        @apply text-2xl font-semibold flex justify-center flex-col items-center p-10 text-white
+    }
+}
