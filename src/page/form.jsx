@@ -19,7 +19,7 @@ function LoginForm() {
           {/* Email*/}
           <div>
             <label htmlFor=""  className='font-bold'>Email</label>
-              <input type="text"
+              <input type="email"
                 {...register("email",{
                   required: "Email is required!",
                 })}
